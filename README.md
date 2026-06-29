@@ -200,31 +200,29 @@ react-icons
 
 ✨ Smooth animations and enhanced UX
 
- ##  How to Run the Project Locally (Step-by-Step):
- 1️⃣ Clone the Repositories
- git clone https://github.com/akib2012/ClubSphere_clinet_side.git
- git clone https://github.com/akib2012/ClubSphere_server_side.git
- 2️⃣ Install Dependencies
+## How to Run the Project Locally (Step-by-Step):
+
+1️⃣ Clone the Repositories
+git clone https://github.com/Fayjur-Rafi/ClubSphere_clinet_side_project
+git clone https://github.com/Fayjur-Rafi/ClubSphere_clinet_side_project
+2️⃣ Install Dependencies
 npm install
 3️⃣ Environment Variables
 
 Create a .env file in both client and server directories and add:
 
-Client: 
+Client:
 VITE_API_URL=your_server_url
 VITE_FIREBASE_API_KEY=your_key
 VITE_STRIPE_PUBLISHABLE_KEY=your_key
-server: 
+server:
 PORT=5000
 MONGO_URI=your_mongodb_uri
 STRIPE_SECRET_KEY=your_stripe_secret
 FB_SERVICE_KEY=your_firebase_service_key
 
-
 4️⃣ Run the Project
 npm run dev
- 
-
 
 🧪 Testing Accounts
 👑 Admin
@@ -235,7 +233,7 @@ Password: Admin@1234
 
 🧑‍💼 Club Manager
 
-Email: manager100@gmail.com
+Email: fayjurrafi123@gmail.com
 
 Password: Manager@11234
 
@@ -249,12 +247,12 @@ Password: User@11234
 
 🌐 Live Site: https://profound-pixie-0f79f1.netlify.app/
 
-🖥 Server Repo: https://github.com/akib2012/ClubSphere_server_side.git
+🖥 Server Repo:https://github.com/Fayjur-Rafi/ClubSphere_clinet_side_project
 
-💻 Client Repo: https://github.com/akib2012/ClubSphere_clinet_side.git
+💻 Client Repo: https://github.com/Fayjur-Rafi/ClubSphere_clinet_side_project
 
 👨‍💻 Developed by
 
-MD Perbej Bhuiyan Akib 🚀
+MD Fayjur Rafi 🚀
 
 © All Rights Reserved
